@@ -1,0 +1,6 @@
+{
+  "assistant_name": "PokerBear",
+  "model": "gpt-4o-mini",
+  "enable_clipboard_read": false,
+  "enable_voice": true
+}
